@@ -1,4 +1,43 @@
 .scene{
     background-image: url(C:\Users\yours\Downloads\work\notificial\frontend\src\assets\staffroom.png);
     height: 100vh;
+    position: relative;
+    overflow: hidden;
+}
+
+.okay{
+    height: 400px;
+    cursor: pointer;
+    padding-top: 195px;
+    padding-left: 80px;
+}
+
+.board{
+    height:770px;
+    position: relative;
+    bottom:510px;
+    left:500px
+}
+
+.np{
+ position: absolute;
+height:100px;
+width: 250px;
+top:70px;
+left:950px;
+
+}
+
+.calendar{
+    position: absolute;
+    height:180px;
+   top:220px;
+   left:520px;
+}
+
+.plant{
+    position: absolute;
+    height:200px;
+   top:440px;
+   left:20px;
 }
