@@ -1,5 +1,5 @@
 .scene{
-    background-image: url(C:\Users\yours\Downloads\work\notificial\frontend\src\assets\staffroom.png);
+    background-image: url(../assets/staffroom.png);
     height: 100vh;
     position: relative;
     overflow: hidden;
@@ -13,11 +13,87 @@
 }
 
 .board{
-    height:770px;
+    height:800px;
     position: relative;
     bottom:510px;
-    left:500px
+    left:490px
 }
+
+.board-notices {
+    position: absolute;
+    top: 250px;
+    left: 620px;
+    width: 350px;
+    z-index: 2;
+    color: white;
+    text-align: center;
+}
+
+.notice {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: rgba(0, 0, 0, 0.8);
+    color: white;
+
+    padding: 10px 18px;
+    margin: 15px 0;
+    left:20px;
+    border-radius: 5px;
+    gap: 12px;
+}
+
+.board-notices {
+    position: absolute;
+    top: 215px;
+    left: 870px;
+    width: 350px;
+    z-index: 2;
+    color: white;
+    text-align: center;
+}
+.notice h4 {
+    margin: 0;
+    font-size: 14px;
+    text-align: left;
+}
+
+.notice p {
+    margin: 0;
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+
+.notice {
+    cursor: pointer;
+}
+
+.notice:hover {
+    background: rgba(0, 0, 0, 0.95);
+    transform: scale(1.02);
+}
+
+.notice-popup {
+    position: absolute;
+    z-index: 10;
+    top: 25%;
+    left: 30%;
+    width: 400px;
+    padding: 25px;
+    background: #f5f0e6;
+    color: #222;
+    border: 3px solid #654321;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.5);
+}
+
+.notice-popup button {
+    float: right;
+    cursor: pointer;
+}
+
 
 .np{
  position: absolute;
@@ -28,11 +104,27 @@ left:950px;
 
 }
 
-.calendar{
+.nameplate-container {
     position: absolute;
-    height:180px;
-   top:220px;
-   left:520px;
+    top: 0;
+    left: 0;
+}
+
+.department-name {
+    position: absolute;
+    top: 105px;
+    left: 950px;
+    width: 250px;
+    text-align: center;
+    color: black;
+    z-index: 2;
+}
+
+.nameplate-container select {
+    position: absolute;
+    top: 110px;
+    left: 900px;
+    z-index: 3;
 }
 
 .plant{
@@ -41,3 +133,25 @@ left:950px;
    top:440px;
    left:20px;
 }
+.calendar-container {
+    position: absolute;
+    top: 180px;
+    left: 520px;
+}
+
+.calendar {
+    height: 180px;
+    position: relative;
+    z-index: 1;
+}
+
+.day {
+    position: absolute;
+    top: 60px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    color: black;
+    z-index: 2;
+}
+
